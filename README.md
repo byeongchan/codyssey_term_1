@@ -6,8 +6,6 @@
 
 [2. 노션페이지](#2-노션페이지)
 
-[3. 기획서](#3-기획서)
-
 ## 1. 자동화 워크플로우
 ```
 https://us2.make.com/public/shared-scenario/U8eCcrlLQuN/integration-rss
@@ -247,5 +245,3 @@ JSON 이외의 설명이나 문장은 절대 작성하지 마세요.
 ```
 https://app.notion.com/p/3ab88882a92080c1903ee40ede75f86a?v=3ab88882a92080c1ada6000c68568575&source=copy_link
 ```
-
-## 3. 기획서
