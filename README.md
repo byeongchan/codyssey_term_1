@@ -9,7 +9,9 @@
 [3. 기획서](#3-기획서)
 
 ## 1. 자동화 워크플로우
-
+```
+https://us2.make.com/public/shared-scenario/U8eCcrlLQuN/integration-rss
+```
 1. 설정된 시간
     - 매일 오전9시에 실행되도록 설정
     - 타임존 : Asia/Seoul
