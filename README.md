@@ -44,7 +44,7 @@ https://us2.make.com/public/shared-scenario/U8eCcrlLQuN/integration-rss
         - 스포츠
         - IT/과학
         - 기타
-    뉴스의 핵심 사건과 결과*영향을 기준으로 감성을 분류한다.
+    - 뉴스의 핵심 사건과 결과*영향을 기준으로 감성을 분류한다.
         - 긍정
         - 부정
     - Gemini 에 입력한 프롬프트
