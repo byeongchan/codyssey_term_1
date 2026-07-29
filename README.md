@@ -6,6 +6,18 @@
 
 [2. 노션페이지](#2-노션페이지)
 
+
+---
+### 사용된 도구
+|구분|이름|
+|---|---|
+|워크플로우|Make|
+|AI|Gemini|
+|DB|Google Sheets / Notion|
+
+---
+
+
 ## 1. 자동화 워크플로우
 ```
 https://us2.make.com/public/shared-scenario/U8eCcrlLQuN/integration-rss
